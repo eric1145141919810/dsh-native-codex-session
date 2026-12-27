@@ -1,0 +1,11 @@
+- insert:
+    - id: native-codex-session
+      name: dsh-native-codex-session
+      config:
+        autoFallbackOnQuotaError: true
+        fallbackProvider: dsh
+        fallbackRoute: deepseek-account
+        fallbackModel: deepseek-v4.1-flash
+        syncMode: recent
+        recentTurns: 8
+        turnTimeoutMs: 1800000

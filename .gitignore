@@ -1,0 +1,8 @@
+node_modules/
+native-test-*/
+*.log
+.env
+.env.*
+.dsh/
+.codex/
+*.tsbuildinfo
